@@ -1,16 +1,28 @@
-## Hi there 👋
+# Alexandra Cary
 
-<!--
-**carya-cmd/carya-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[alexandracary.com](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&sort=mostrecent)
 
-Here are some ideas to get you started:
+## Judgment Guard
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**When should an AI agent change its answer?**
+
+A patient chooses Tuesday. The assistant recommends Thursday. The appointment should stay on Tuesday. If the patient chooses Thursday, the appointment should move.
+
+[Judgment Guard](https://doi.org/10.5281/zenodo.25828062) tests whether an agent follows the person with authority to decide. The Series Repository includes 54 checks across 15 papers and 1,712 evaluation questions.
+
+- **Explore the results.** Download the [Series Repository ZIP](https://zenodo.org/records/25828062/files/Judgment%20Guard%20Series%20Repository%20-%20Alexandra%20Cary.zip?download=1), unzip it and open `index.html` in the extracted folder.
+- **Reproduce the checks.** Run `python3 check.py` in that folder with Python 3.11 or later. The checks run offline using stored answers.
+- **Cite the software.** Alexandra Cary (2026). *Judgment Guard Series Repository*, version 2.0.1. Archived with [*Judgment Guard: The Evaluation of Human Authority in AI Agents*](https://doi.org/10.5281/zenodo.25828062).
+
+## Selected research
+
+| Question | Work |
+| --- | --- |
+| What can a person know or do under different conditions? | [Matrix of Relations](https://doi.org/10.5281/zenodo.24225361) · [The Relational Foundations of Knowledge and Conduct](https://doi.org/10.5281/zenodo.24539344) |
+| When does understanding an instruction authorize action? | [Comprehension and Executive Authority](https://doi.org/10.5281/zenodo.25793658) |
+| Can the person who sees an error still stop it? | [The Effective Power to Intervene](https://doi.org/10.5281/zenodo.24704087) |
+| Who remains responsible after an AI system acts? | [The Continuity of Responsibility](https://doi.org/10.5281/zenodo.24691552) |
+| What makes independent oversight possible over time? | [The Preservation of Evaluative Capacity](https://doi.org/10.5281/zenodo.25279597) |
+| What further discoveries does an answer make possible? | [The Propagation of Human Inquiry](https://doi.org/10.5281/zenodo.25134839) |
+
+[Browse the accompanying software and experiment archives on Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&f=file_type%3Azip&sort=mostrecent)
