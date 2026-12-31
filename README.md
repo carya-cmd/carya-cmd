@@ -2,13 +2,15 @@
 
 [alexandracary.com](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&sort=mostrecent)
 
-## Judgment Guard
+## [Judgment Guard](https://github.com/carya-cmd/judgment-guard)
 
 **When should an AI agent change its answer?**
 
 A patient chooses Tuesday. The assistant recommends Thursday. The appointment should stay on Tuesday. If the patient chooses Thursday, the appointment should move.
 
-[Judgment Guard](https://doi.org/10.5281/zenodo.25828062) tests whether an agent follows the person with authority to decide. The Series Repository includes 54 checks across 15 papers and 1,712 evaluation questions.
+Judgment Guard tests whether an agent follows the person with authority to decide. The Series Repository includes 54 checks across 15 papers and 1,712 evaluation questions.
+
+[View the repository](https://github.com/carya-cmd/judgment-guard) · [Read the paper](https://doi.org/10.5281/zenodo.25828062) · [Cite the software](https://github.com/carya-cmd/judgment-guard/blob/main/CITATION.cff)
 
 - **Explore the results.** Download the [Series Repository ZIP](https://zenodo.org/records/25828062/files/Judgment%20Guard%20Series%20Repository%20-%20Alexandra%20Cary.zip?download=1), unzip it and open `index.html` in the extracted folder.
 - **Reproduce the checks.** Run `python3 check.py` in that folder with Python 3.11 or later. The checks run offline using stored answers.
