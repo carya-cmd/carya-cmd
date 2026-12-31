@@ -2,6 +2,14 @@
 
 [alexandracary.com](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&sort=mostrecent)
 
+## [On Human Modeling Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)
+
+**Can you still stop the payment?**
+
+A reviewer spots the wrong account number at 9:57. The transfer goes through at 10:00. A hold takes three minutes. [Move the clock by one minute](https://carya-cmd.github.io/on-human-modeling/) and see what changes.
+
+[Try all six experiments](https://carya-cmd.github.io/on-human-modeling/#experiments) · [Search 503 Zenodo records](https://carya-cmd.github.io/on-human-modeling/research.html) · [View the repository](https://github.com/carya-cmd/on-human-modeling) · [Cite the lab](https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff)
+
 ## [Judgment Guard](https://github.com/carya-cmd/judgment-guard)
 
 **When should an AI agent change its answer?**
