@@ -16,6 +16,16 @@ Judgment Guard tests whether an agent follows the person with authority to decid
 - **Reproduce the checks.** Run `python3 check.py` in that folder with Python 3.11 or later. The checks run offline using stored answers.
 - **Cite the software.** Alexandra Cary (2026). *Judgment Guard Series Repository*, version 2.0.1. Archived with [*Judgment Guard: The Evaluation of Human Authority in AI Agents*](https://doi.org/10.5281/zenodo.25828062).
 
+## [Witmark Verifier](https://github.com/carya-cmd/witmark-verifier)
+
+**What does the evidence actually support?**
+
+A supplier reports a 20% reduction in review time. A memo quotes a 20% reduction in review costs. Change one word in the [interactive example](https://carya-cmd.github.io/witmark-verifier/) to see where the claim loses its support.
+
+Witmark records the passages behind a claim, the limits of each finding and the history of revisions. The Python and JavaScript verifiers include 176 synthetic test cases across 16 rules.
+
+[View the repository](https://github.com/carya-cmd/witmark-verifier) · [Read the format](https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md) · [Cite the software](https://github.com/carya-cmd/witmark-verifier/blob/main/CITATION.cff)
+
 ## Selected research
 
 | Question | Work |
