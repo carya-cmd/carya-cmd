@@ -11,7 +11,7 @@
 
 On Human Modeling studies what an AI system may decide, what evidence survives as a conclusion travels and who can still step in when a decision goes wrong.
 
-[alexandracary.com](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&sort=mostrecent) · [ORCID](https://orcid.org/0009-0008-2399-5510)
+[alexandracary.com](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&sort=mostrecent) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [OpenAlex](https://openalex.org/authors/A5159573497)
 
 <!-- zenodo:latest -->
 **[Latest on Zenodo](https://github.com/carya-cmd/carya-cmd/tree/main/zenodo)** &nbsp; · &nbsp; [The Fulfillment of Intelligence](https://doi.org/10.5281/zenodo.25860587) &nbsp; · &nbsp; [The Breadth of a Restriction](https://doi.org/10.5281/zenodo.25860463)
