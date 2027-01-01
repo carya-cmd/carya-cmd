@@ -1,5 +1,18 @@
 # Independent replication
 
+## Apply the Matrix
+
+Choose a public or fictional case in [one of eight fields](https://carya-cmd.github.io/on-human-modeling/matrix/#fields) or start with your own. Keep your original question and first proposed answer.
+
+1. Identify the Matrix entry by code and paper. For [L4.11](https://doi.org/10.5281/zenodo.24204279), distinguish the moment the audience sees the key from the moment Lena finds it.
+2. Specify what you will change and what you will hold fixed. In the film, move just one shot. Before showing either cut, write down what would count against your interpretation.
+3. Record the new question, the result, a competing explanation and the limits of the comparison. If you already had the same idea, say so.
+4. Try a fresh case without the prompts. Describe what you could do independently. An illustration in one field leaves transfer to another an open question.
+
+[First application](https://carya-cmd.github.io/on-human-modeling/matrix/first-application.html) · [Fillable worksheet](https://carya-cmd.github.io/on-human-modeling/matrix/Matrix_of_Relations_A_First_Application.pdf) · [Citation and permissions](https://carya-cmd.github.io/on-human-modeling/matrix/#cite)
+
+## Check the published tools
+
 **Open for independent replication.** Can a model give the same answer twice and be wrong both times? Judgment Guard counts agreement and correctness separately. The other four projects let you check a scoring rule, a disclosure rating, a quotation or a decision under stated conditions.
 
 ## Verify a copy
@@ -88,5 +101,7 @@ These are metamorphic checks. Change one fact at a time. The correct visit shoul
 **Report an extension.** Preserve the original records. Give the revision, runtimes, changed condition, expected result, observed result and denominator. Use synthetic or permitted material. A useful counterexample identifies the smallest change that breaks the proposed rule.
 
 ## Reuse
+
+The [Matrix of Relations dataset](https://doi.org/10.5281/zenodo.24225361) is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). **Commercial use of the Matrix dataset requires separate permission from [Alexandra Cary](https://www.alexandracary.com/#contact).** For noncommercial reuse, credit Alexandra Cary, link the license and indicate changes. Cite the entry and its paper. The software licenses below apply to the materials named in each project.
 
 [Judgment Guard](https://github.com/carya-cmd/judgment-guard/blob/main/LICENSE-DATA.md) uses MIT for its Python programs and CC BY-NC 4.0 for original research materials. Witmark uses [Apache 2.0](https://github.com/carya-cmd/witmark-verifier/blob/main/LICENSE) for code and examples and [CC BY 4.0](https://github.com/carya-cmd/witmark-verifier/blob/main/LICENSE-SPEC) for the record specification. The [Lab](https://github.com/carya-cmd/on-human-modeling/blob/main/NOTICE) and [Index](https://github.com/carya-cmd/decision-authority-index/blob/main/README.md#citation-and-related-work) reserve rights in original material except where stated. [Warrant](https://github.com/carya-cmd/warrant-handoff-benchmark/blob/main/NOTICE.md) carries no general open license. Third-party terms remain in effect. This guide grants no additional permissions.

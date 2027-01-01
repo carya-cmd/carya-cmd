@@ -1,4 +1,4 @@
-<a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf"><img src="./Alexandra-Cary.png" width="100%" alt="Alexandra Cary · On Human Modeling. AI evaluation, human judgment and decision authority. Download the research profile (PDF)."></a>
+<a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf"><img src="./Alexandra-Cary.png" width="100%" alt="Alexandra Cary · On Human Modeling. The Matrix of Relations, intelligence, inquiry and creative discovery. Download the research profile (PDF)."></a>
 
 <p align="center">
   <strong><a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">↓ Download Alexandra Cary’s research profile (PDF)</a></strong> &nbsp; · &nbsp;
@@ -10,14 +10,28 @@
 </p>
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.24539344"><img src="https://raw.githubusercontent.com/carya-cmd/carya-cmd/main/.github/badges/paper.svg" alt="The Relational Foundations of Knowledge and Conduct · paper DOI 10.5281/zenodo.24539344" height="21"></a>
+  <a href="https://doi.org/10.5281/zenodo.24225361"><img src="https://raw.githubusercontent.com/carya-cmd/carya-cmd/main/.github/badges/paper.svg" alt="On Human Modeling · Matrix of Relations · dataset DOI 10.5281/zenodo.24225361" height="21"></a>
   <a href="https://orcid.org/0009-0008-2399-5510"><img src="https://raw.githubusercontent.com/carya-cmd/carya-cmd/main/.github/badges/author.svg" alt="Alexandra Cary · ORCID 0009-0008-2399-5510" height="21"></a>
   <a href="https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reuse"><img src="https://raw.githubusercontent.com/carya-cmd/carya-cmd/main/.github/badges/terms.svg" alt="Licenses and terms by project" height="21"></a>
   <a href="https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result"><img src="https://raw.githubusercontent.com/carya-cmd/carya-cmd/main/.github/badges/checks.svg" alt="Offline checks for five projects" height="21"></a>
   <a href="#releases-and-citations"><img src="https://raw.githubusercontent.com/carya-cmd/carya-cmd/main/.github/badges/versions.svg" alt="Latest releases and citation files by project" height="21"></a>
 </p>
 
-**[Start with the Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)** · Interactive experiments and evaluation tools for AI decision authority and human oversight.
+## [The Matrix of Relations](https://carya-cmd.github.io/on-human-modeling/matrix/)
+
+*On Human Modeling* develops the Matrix of Relations as a foundational framework for studying intelligence. How does a person learn to see a distinction, and what can they discover or create once they see it?
+
+**[Who finds the key first?](https://carya-cmd.github.io/on-human-modeling/matrix/first-application.html)** A film editor can let the audience see a key before the character finds it. Move one shot. When the footsteps begin, what are you waiting to find out?
+
+[Explore eight fields](https://carya-cmd.github.io/on-human-modeling/matrix/#fields) · [Apply the Matrix to your own question](https://carya-cmd.github.io/on-human-modeling/matrix/first-application.html#your-case) · [Fillable worksheet (PDF)](https://carya-cmd.github.io/on-human-modeling/matrix/Matrix_of_Relations_A_First_Application.pdf) · [Browse 361 entries](https://www.alexandracary.com/relational-mechanism-framework.html)
+
+Start with [creative discovery](https://carya-cmd.github.io/on-human-modeling/matrix/#film), [science](https://carya-cmd.github.io/on-human-modeling/matrix/#science), [education](https://carya-cmd.github.io/on-human-modeling/matrix/#education), [law](https://carya-cmd.github.io/on-human-modeling/matrix/#law), [economics](https://carya-cmd.github.io/on-human-modeling/matrix/#economics), [institutional design](https://carya-cmd.github.io/on-human-modeling/matrix/#institutions), [human relationships](https://carya-cmd.github.io/on-human-modeling/matrix/#relationships) or [artificial intelligence](https://carya-cmd.github.io/on-human-modeling/matrix/#ai).
+
+The [Matrix of Relations dataset](https://doi.org/10.5281/zenodo.24225361) is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). **Commercial use of the Matrix dataset requires separate permission from [Alexandra Cary](https://www.alexandracary.com/#contact).**
+
+### [Applied research · Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)
+
+How much power does a reviewer actually have when the clock is running?
 
 **Try it in 30 seconds.** [Open The Last Minute](https://carya-cmd.github.io/on-human-modeling/#simulator) and move *Error found at* from 9:57 to 9:56. A hold takes three minutes. Can the reviewer stop the 10:00 payment in both cases?
 
@@ -27,7 +41,7 @@
 
 [One-page guide](https://carya-cmd.github.io/on-human-modeling/guide.html) · [All 19 demonstrations](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Checks for all five projects](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result)
 
-**Topics** · AI governance · reproducible AI evaluation · human oversight · decision authority · agent authorization · evidence transfer · AI accountability · metamorphic testing · human-AI interaction
+**Applied topics** · AI governance · reproducible AI evaluation · human oversight · decision authority · agent authorization · evidence transfer · AI accountability · metamorphic testing · human-AI interaction
 
 [alexandracary.com](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&sort=mostrecent) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [OpenAlex](https://openalex.org/authors/A5159573497)
 
@@ -46,6 +60,10 @@
 | [Witmark Verifier](https://github.com/carya-cmd/witmark-verifier) | Source verification | [Check a quotation](https://carya-cmd.github.io/witmark-verifier/) |
 
 ## How this work is validated
+
+**The framework.** The [foundations paper](https://doi.org/10.5281/zenodo.24539344) makes a conceptual argument. To examine an entry, state the question you could ask beforehand. Identify what the new distinction adds and look for a case where it makes no difference. [Try a second case](https://carya-cmd.github.io/on-human-modeling/matrix/#apply) without the prompts.
+
+**The tools.** The checks below concern the five projects and the results they report.
 
 Judgment Guard recalculates findings from stored model answers. The other projects check synthetic cases, recorded ratings, quotations or scoring rules. All five include checks that run offline without a model API. The Lab pairs fictional decisions with documented public events so readers can compare a rule with the evidence behind it.
 
@@ -115,6 +133,8 @@ Witmark links a claim to its source passage, the limits of the finding and its r
 
 ## How to extend this
 
+**In another field**, describe a case before applying a Matrix entry. Keep the original account. Record the new question, what you tried, the result and any alternative explanation. [How to document an application](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#apply-the-matrix).
+
 Change one condition and say in advance what should happen. In Judgment Guard, a new goal can change the right choice while reversing the display order should preserve it. For the Decision Authority Index, try a purchase hold that expires the instant review ends. Keep the price policy fixed and test one minute on either side. [Build a matched comparison](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#how-to-extend-this).
 
 ## Selected research
@@ -142,6 +162,8 @@ Change one condition and say in advance what should happen. In Judgment Guard, a
 These indexes and summaries document discovery. They provide no evidence of independent replication or endorsement.
 
 ## Releases and citations
+
+Cary, A. (2026). *On Human Modeling: Matrix of Relations* [Data set]. Zenodo. [10.5281/zenodo.24225361](https://doi.org/10.5281/zenodo.24225361). Include the entry code and cite its paper. [Attribution and permissions](https://carya-cmd.github.io/on-human-modeling/matrix/#rights).
 
 | Project | Release | Citation |
 | --- | --- | --- |
