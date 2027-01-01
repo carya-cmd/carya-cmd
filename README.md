@@ -46,7 +46,7 @@ How much power does a reviewer actually have when the clock is running?
 [alexandracary.com](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&sort=mostrecent) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [OpenAlex](https://openalex.org/authors/A5159573497)
 
 <!-- zenodo:latest -->
-**[Latest on Zenodo](https://github.com/carya-cmd/carya-cmd/tree/main/zenodo)** &nbsp; · &nbsp; [The Fulfillment of Intelligence](https://doi.org/10.5281/zenodo.25860587) &nbsp; · &nbsp; [The Breadth of a Restriction](https://doi.org/10.5281/zenodo.25860463)
+**[Latest on Zenodo](https://github.com/carya-cmd/carya-cmd/tree/main/zenodo)** &nbsp; · &nbsp; [The Scope of Approval for an AI System](https://doi.org/10.5281/zenodo.25862520) &nbsp; · &nbsp; [The Reliability of Selective Prediction](https://doi.org/10.5281/zenodo.25862433)
 <!-- /zenodo:latest -->
 
 ## In this profile
