@@ -10,7 +10,9 @@ A reviewer spots the wrong account number at 9:57. The transfer goes through at 
 
 Now consider [a documented AI training run](https://carya-cmd.github.io/on-human-modeling/#investigate). How much longer did it continue after a reviewer acknowledged the alert?
 
-Each of the six experiments pairs a fictional decision with a documented event. [Check the sources and method](https://carya-cmd.github.io/on-human-modeling/method.html) or [download the versioned release](https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.0).
+**[Download the 20-page workbook (PDF)](https://carya-cmd.github.io/on-human-modeling/On_Human_Modeling_Six_Interactive_Experiments.pdf)** · [Preview and cite the workbook](https://carya-cmd.github.io/on-human-modeling/workbook.html)
+
+Each experiment pairs a fictional decision with a documented event. The fillable workbook includes 24 questions, a separate answer key and links to the [sources and method](https://carya-cmd.github.io/on-human-modeling/method.html).
 
 [Try all six experiments](https://carya-cmd.github.io/on-human-modeling/#experiments) · [Search 503 Zenodo records](https://carya-cmd.github.io/on-human-modeling/research.html) · [View the repository](https://github.com/carya-cmd/on-human-modeling) · [Cite the lab](https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff)
 
