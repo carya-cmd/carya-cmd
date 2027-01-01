@@ -16,6 +16,14 @@ Each experiment pairs a fictional decision with a documented event. The fillable
 
 [Try all six experiments](https://carya-cmd.github.io/on-human-modeling/#experiments) · [Search 503 Zenodo records](https://carya-cmd.github.io/on-human-modeling/research.html) · [View the repository](https://github.com/carya-cmd/on-human-modeling) · [Cite the lab](https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff)
 
+## [Warrant Handoff Benchmark](https://carya-cmd.github.io/warrant-handoff-benchmark/)
+
+**The ticket closed. Did the evidence change?**
+
+An AI agent can answer *Probable* every time and pass all 24 confidence checks. [Try the scoring example](https://carya-cmd.github.io/warrant-handoff-benchmark/#score) and see what happens when a second agent must decide whether the cause is settled.
+
+[Compare the cases](https://carya-cmd.github.io/warrant-handoff-benchmark/#explore) · [Download the protocol (PDF)](https://carya-cmd.github.io/warrant-handoff-benchmark/Warrant_Handoff_Protocol.pdf) · [Test your own models](https://github.com/carya-cmd/warrant-handoff-benchmark/blob/main/RUNNING.md) · [Cite the benchmark](https://github.com/carya-cmd/warrant-handoff-benchmark/releases/tag/v1.0.0)
+
 ## [Judgment Guard](https://github.com/carya-cmd/judgment-guard)
 
 **When should an AI agent change its answer?**
