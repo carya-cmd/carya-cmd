@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="21" viewBox="0 0 122 21" role="img" aria-label="Offline checks for five projects">
+<title>Offline checks for five projects</title>
+<rect width="122" height="21" fill="#1647A4" rx="3"/>
+<path d="M3 0H52V21H3Q0 21 0 18V3Q0 0 3 0" fill="#252320"/>
+<g fill="#fff" text-anchor="middle" font-family="Verdana,DejaVu Sans,Arial,sans-serif" font-size="11">
+<text x="26" y="14.5" textLength="37" lengthAdjust="spacingAndGlyphs">Offline</text>
+<text x="87" y="14.5" textLength="54" lengthAdjust="spacingAndGlyphs">5 projects</text>
+</g>
+</svg>

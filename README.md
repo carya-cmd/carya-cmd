@@ -9,7 +9,21 @@
   <a href="#releases-and-citations">Releases and citations</a>
 </p>
 
-On Human Modeling studies what an AI system may decide, what evidence survives as a conclusion travels and who can still step in when a decision goes wrong.
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.24539344"><img src="https://raw.githubusercontent.com/carya-cmd/carya-cmd/main/.github/badges/paper.svg" alt="The Relational Foundations of Knowledge and Conduct · paper DOI 10.5281/zenodo.24539344" height="21"></a>
+  <a href="https://orcid.org/0009-0008-2399-5510"><img src="https://raw.githubusercontent.com/carya-cmd/carya-cmd/main/.github/badges/author.svg" alt="Alexandra Cary · ORCID 0009-0008-2399-5510" height="21"></a>
+  <a href="https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reuse"><img src="https://raw.githubusercontent.com/carya-cmd/carya-cmd/main/.github/badges/terms.svg" alt="Licenses and terms by project" height="21"></a>
+  <a href="https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result"><img src="https://raw.githubusercontent.com/carya-cmd/carya-cmd/main/.github/badges/checks.svg" alt="Offline checks for five projects" height="21"></a>
+  <a href="#releases-and-citations"><img src="https://raw.githubusercontent.com/carya-cmd/carya-cmd/main/.github/badges/versions.svg" alt="Latest releases and citation files by project" height="21"></a>
+</p>
+
+**[Start with the Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)** · Interactive experiments and evaluation tools for AI decision authority and human oversight.
+
+**Try it in 30 seconds.** [Move the clock back one minute](https://carya-cmd.github.io/on-human-modeling/#simulator). Can the reviewer who spotted the error still stop the payment? [Read the one-page guide](https://carya-cmd.github.io/on-human-modeling/guide.html) or [compare all 19 demonstrations](https://carya-cmd.github.io/on-human-modeling/explore.html).
+
+**Recheck a result.** From the [Judgment Guard](https://github.com/carya-cmd/judgment-guard) folder, run `python3 -B check.py` with Python 3.11 or later to recount 54 findings offline. [Cite the release](https://github.com/carya-cmd/judgment-guard/blob/v2.0.1/CITATION.cff) · [Choose a project](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result)
+
+**Topics** · AI governance · reproducible AI evaluation · human oversight · decision authority · agent authorization · evidence transfer · AI accountability · metamorphic testing · human-AI interaction
 
 [alexandracary.com](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&sort=mostrecent) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [OpenAlex](https://openalex.org/authors/A5159573497)
 
@@ -26,6 +40,14 @@ On Human Modeling studies what an AI system may decide, what evidence survives a
 | [Decision Authority Index](https://github.com/carya-cmd/decision-authority-index) | AI governance | [Explore nine decisions](https://carya-cmd.github.io/decision-authority-index/demos.html) |
 | [Judgment Guard](https://github.com/carya-cmd/judgment-guard) | Agent authorization | [Test an AI agent](https://github.com/carya-cmd/judgment-guard/blob/main/README.md#test-another-model) |
 | [Witmark Verifier](https://github.com/carya-cmd/witmark-verifier) | Source verification | [Check a quotation](https://carya-cmd.github.io/witmark-verifier/) |
+
+## How this work is validated
+
+Judgment Guard recalculates findings from stored model answers. The other projects check synthetic cases, recorded ratings, quotations or scoring rules. All five include checks that run offline without a model API. The Lab pairs fictional decisions with documented public events so readers can compare a rule with the evidence behind it.
+
+Each project publishes `SHA256SUMS` and a citation file. [Verify the files](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#verify-a-copy), rerun the checks and cite the release or commit you examined. A matching score shows that the calculation can be repeated. Deciding whether it measures the right thing takes a separate test.
+
+**Open for independent replication.** [Commands and expected results](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md) · [27 papers matched to projects and demonstrations](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 ## [On Human Modeling Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)
 
@@ -87,6 +109,10 @@ Witmark links a claim to its source passage, the limits of the finding and its r
 
 [Try the verifier](https://carya-cmd.github.io/witmark-verifier/) · [Changed quotation](https://github.com/carya-cmd/witmark-verifier/blob/main/examples/changed-quote.json) · [Record format](https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md) · [Run the tests](https://github.com/carya-cmd/witmark-verifier#check-the-verifiers)
 
+## How to extend this
+
+Change one condition and say in advance what should happen. In Judgment Guard, a new goal can change the right choice while reversing the display order should preserve it. For the Decision Authority Index, try a purchase hold that expires the instant review ends. Keep the price policy fixed and test one minute on either side. [Build a matched comparison](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#how-to-extend-this).
+
 ## Selected research
 
 [Search the December 2026 catalogue of 503 Zenodo records](https://carya-cmd.github.io/on-human-modeling/research.html) · [Software and experiment archives](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&f=file_type%3Azip&sort=mostrecent)
@@ -103,12 +129,20 @@ Witmark links a claim to its source passage, the limits of the finding and its r
 | What keeps independent oversight possible over time? | [The Preservation of Evaluative Capacity](https://doi.org/10.5281/zenodo.25279597) |
 | What further discoveries does an answer make possible? | [The Propagation of Human Inquiry](https://doi.org/10.5281/zenodo.25134839) |
 
+## External research listings
+
+- [Benchmark Radar](https://benchmark-radar.org/records/zenodo/25134672/) indexes *The Transfer of Warrant*. [AI Fault Line](https://aifaultline.com/authors/alexandra-cary/) lists four papers on work, productivity and inequality.
+- The nursing research digest *Pflege-KI-Digest* summarizes five papers in its [December 21](https://nursing-ai.org/digest/2026-12-21.html), [December 22](https://nursing-ai.org/digest/2026-12-22.html) and [December 31](https://nursing-ai.org/digest/2026-12-31.html) editions.
+- The automated Praxis literature scan flagged [The Measure of Human Inquiry](https://github.com/garypagangit/praxis/issues/118) and [The Operational Incorporation of Knowledge](https://github.com/garypagangit/praxis/issues/123).
+
+These indexes and summaries document discovery. They provide no evidence of independent replication or endorsement.
+
 ## Releases and citations
 
 | Project | Release | Citation |
 | --- | --- | --- |
-| [Interactive Research Lab](https://github.com/carya-cmd/on-human-modeling) | [v2.0.1](https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.1) | [Citation file](https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff) |
-| [Warrant Handoff Benchmark](https://github.com/carya-cmd/warrant-handoff-benchmark) | [v1.0.0](https://github.com/carya-cmd/warrant-handoff-benchmark/releases/tag/v1.0.0) | [Citation file](https://github.com/carya-cmd/warrant-handoff-benchmark/blob/main/CITATION.cff) |
-| [Decision Authority Index](https://github.com/carya-cmd/decision-authority-index) | [v1.1.0](https://github.com/carya-cmd/decision-authority-index/releases/tag/v1.1.0) | [Citation file](https://github.com/carya-cmd/decision-authority-index/blob/main/CITATION.cff) |
-| [Judgment Guard](https://github.com/carya-cmd/judgment-guard) | [v2.0.1](https://github.com/carya-cmd/judgment-guard/releases/tag/v2.0.1) | [Citation file](https://github.com/carya-cmd/judgment-guard/blob/main/CITATION.cff) |
-| [Witmark Verifier](https://github.com/carya-cmd/witmark-verifier) | [v0.2.0](https://github.com/carya-cmd/witmark-verifier/releases/tag/v0.2.0) | [Citation file](https://github.com/carya-cmd/witmark-verifier/blob/main/CITATION.cff) |
+| [Interactive Research Lab](https://github.com/carya-cmd/on-human-modeling) | [v2.0.1](https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.1) | [Citation file](https://github.com/carya-cmd/on-human-modeling/blob/v2.0.1/CITATION.cff) |
+| [Warrant Handoff Benchmark](https://github.com/carya-cmd/warrant-handoff-benchmark) | [v1.0.0](https://github.com/carya-cmd/warrant-handoff-benchmark/releases/tag/v1.0.0) | [Citation file](https://github.com/carya-cmd/warrant-handoff-benchmark/blob/v1.0.0/CITATION.cff) |
+| [Decision Authority Index](https://github.com/carya-cmd/decision-authority-index) | [v1.1.0](https://github.com/carya-cmd/decision-authority-index/releases/tag/v1.1.0) | [Citation file](https://github.com/carya-cmd/decision-authority-index/blob/v1.1.0/CITATION.cff) |
+| [Judgment Guard](https://github.com/carya-cmd/judgment-guard) | [v2.0.1](https://github.com/carya-cmd/judgment-guard/releases/tag/v2.0.1) | [Citation file](https://github.com/carya-cmd/judgment-guard/blob/v2.0.1/CITATION.cff) |
+| [Witmark Verifier](https://github.com/carya-cmd/witmark-verifier) | [v0.2.0](https://github.com/carya-cmd/witmark-verifier/releases/tag/v0.2.0) | [Citation file](https://github.com/carya-cmd/witmark-verifier/blob/v0.2.0/CITATION.cff) |

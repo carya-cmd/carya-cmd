@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="21" viewBox="0 0 137 21" role="img" aria-label="Latest releases and citation files by project">
+<title>Latest releases and citation files by project</title>
+<rect width="137" height="21" fill="#6B1436" rx="3"/>
+<path d="M3 0H67V21H3Q0 21 0 18V3Q0 0 3 0" fill="#252320"/>
+<g fill="#fff" text-anchor="middle" font-family="Verdana,DejaVu Sans,Arial,sans-serif" font-size="11">
+<text x="33.5" y="14.5" textLength="52" lengthAdjust="spacingAndGlyphs">Releases</text>
+<text x="102" y="14.5" textLength="54" lengthAdjust="spacingAndGlyphs">5 projects</text>
+</g>
+</svg>
