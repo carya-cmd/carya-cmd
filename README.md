@@ -19,9 +19,13 @@
 
 **[Start with the Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)** · Interactive experiments and evaluation tools for AI decision authority and human oversight.
 
-**Try it in 30 seconds.** [Move the clock back one minute](https://carya-cmd.github.io/on-human-modeling/#simulator). Can the reviewer who spotted the error still stop the payment? [Read the one-page guide](https://carya-cmd.github.io/on-human-modeling/guide.html) or [compare all 19 demonstrations](https://carya-cmd.github.io/on-human-modeling/explore.html).
+**Try it in 30 seconds.** [Open The Last Minute](https://carya-cmd.github.io/on-human-modeling/#simulator) and move *Error found at* from 9:57 to 9:56. A hold takes three minutes. Can the reviewer stop the 10:00 payment in both cases?
 
-**Recheck a result.** From the [Judgment Guard](https://github.com/carya-cmd/judgment-guard) folder, run `python3 -B check.py` with Python 3.11 or later to recount 54 findings offline. [Cite the release](https://github.com/carya-cmd/judgment-guard/blob/v2.0.1/CITATION.cff) · [Choose a project](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result)
+**Check it offline.** From the [Lab v2.0.1](https://github.com/carya-cmd/on-human-modeling/tree/v2.0.1) folder, run `node tests/check.cjs` with Node.js 18 or later. The check covers 43 configurations across six exercises, including both payment times.
+
+**Cite it.** [Interactive Research Lab v2.0.1](https://github.com/carya-cmd/on-human-modeling/blob/v2.0.1/CITATION.cff) · [Related paper, *The Effective Power to Intervene*](https://doi.org/10.5281/zenodo.24704087)
+
+[One-page guide](https://carya-cmd.github.io/on-human-modeling/guide.html) · [All 19 demonstrations](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Checks for all five projects](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result)
 
 **Topics** · AI governance · reproducible AI evaluation · human oversight · decision authority · agent authorization · evidence transfer · AI accountability · metamorphic testing · human-AI interaction
 
