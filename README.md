@@ -3,10 +3,15 @@
 <p align="center">
   <strong><a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">↓ Download Alexandra Cary’s research profile (PDF)</a></strong> &nbsp; · &nbsp;
   <a href="https://github.com/carya-cmd/carya-cmd/blob/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Preview online</a> &nbsp; · &nbsp;
+  <strong><a href="https://github.com/carya-cmd/carya-cmd/tree/main/zenodo">Daily Zenodo index</a></strong> &nbsp; · &nbsp;
   <a href="#releases-and-citations">Releases and citations</a>
 </p>
 
 [alexandracary.com](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&sort=mostrecent) · [ORCID](https://orcid.org/0009-0008-2399-5510)
+
+<!-- zenodo:latest -->
+**[Latest on Zenodo](https://github.com/carya-cmd/carya-cmd/tree/main/zenodo)** &nbsp; · &nbsp; [The Fulfillment of Intelligence](https://doi.org/10.5281/zenodo.25860587) &nbsp; · &nbsp; [The Breadth of a Restriction](https://doi.org/10.5281/zenodo.25860463)
+<!-- /zenodo:latest -->
 
 | GitHub repository | Research area | Start here |
 | --- | --- | --- |
@@ -68,7 +73,7 @@ Witmark links a claim to its source passage, the limits of the finding and its r
 
 ## Selected research
 
-[Search 503 Zenodo records](https://carya-cmd.github.io/on-human-modeling/research.html) · [Software and experiment archives](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&f=file_type%3Azip&sort=mostrecent)
+[Search the December 2026 catalogue of 503 Zenodo records](https://carya-cmd.github.io/on-human-modeling/research.html) · [Software and experiment archives](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&f=file_type%3Azip&sort=mostrecent)
 
 | Question | Publication |
 | --- | --- |
