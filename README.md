@@ -2,17 +2,22 @@
 
 <p align="center">
   <strong><a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">↓ Download Alexandra Cary’s research profile (PDF)</a></strong> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/carya-cmd/blob/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Preview online</a> &nbsp; · &nbsp;
+  <strong><a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a></strong> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/carya-cmd/blob/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Preview PDF</a> &nbsp; · &nbsp;
   <strong><a href="https://github.com/carya-cmd/carya-cmd/tree/main/zenodo">Daily Zenodo index</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md">Papers and demonstrations</a></strong> &nbsp; · &nbsp;
   <a href="#releases-and-citations">Releases and citations</a>
 </p>
+
+On Human Modeling studies what an AI system may decide, what evidence survives as a conclusion travels and who can still step in when a decision goes wrong.
 
 [alexandracary.com](https://www.alexandracary.com/) · [On Human Modeling](https://www.alexandracary.com/papers) · [Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&sort=mostrecent) · [ORCID](https://orcid.org/0009-0008-2399-5510)
 
 <!-- zenodo:latest -->
 **[Latest on Zenodo](https://github.com/carya-cmd/carya-cmd/tree/main/zenodo)** &nbsp; · &nbsp; [The Fulfillment of Intelligence](https://doi.org/10.5281/zenodo.25860587) &nbsp; · &nbsp; [The Breadth of a Restriction](https://doi.org/10.5281/zenodo.25860463)
 <!-- /zenodo:latest -->
+
+## In this profile
 
 | GitHub repository | Research area | Start here |
 | --- | --- | --- |
@@ -30,6 +35,8 @@ A reviewer spots the wrong account number at 9:57. The bank releases the payment
 
 Each experiment pairs a fictional decision with a documented event. The fillable 20-page workbook includes 24 questions, an answer key and links to the sources.
 
+<p align="center"><a href="https://carya-cmd.github.io/on-human-modeling/#simulator"><img src="./figures/on-human-modeling.png" alt="One minute earlier, and the hold gets there first." width="390"></a></p>
+
 [Move the clock](https://carya-cmd.github.io/on-human-modeling/#simulator) · [AI training case](https://carya-cmd.github.io/on-human-modeling/#investigate) · [Workbook PDF](https://carya-cmd.github.io/on-human-modeling/On_Human_Modeling_Six_Interactive_Experiments.pdf) · [Workbook guide](https://carya-cmd.github.io/on-human-modeling/workbook.html) · [Sources and method](https://carya-cmd.github.io/on-human-modeling/method.html)
 
 ## [Warrant Handoff Benchmark](https://carya-cmd.github.io/warrant-handoff-benchmark/)
@@ -39,6 +46,8 @@ Each experiment pairs a fictional decision with a documented event. The fillable
 One AI agent hands an incident to another. The first shift ends and the ticket closes. The test that could determine the cause is still pending.
 
 In the scoring example, answering *Probable* every time passes all 24 confidence checks. Eight matched comparisons test whether the reader treats the cause as settled only when the decisive evidence arrives.
+
+<p align="center"><a href="https://carya-cmd.github.io/warrant-handoff-benchmark/#explore"><img src="./figures/warrant-handoff-benchmark.png" alt="The ticket closed. The question did not." width="390"></a></p>
 
 [Closed ticket](https://carya-cmd.github.io/warrant-handoff-benchmark/#case-P01) · [Confirmed cause](https://carya-cmd.github.io/warrant-handoff-benchmark/#case-P18) · [Scoring simulator](https://carya-cmd.github.io/warrant-handoff-benchmark/#score) · [Protocol PDF](https://carya-cmd.github.io/warrant-handoff-benchmark/Warrant_Handoff_Protocol.pdf) · [Run guide](https://github.com/carya-cmd/warrant-handoff-benchmark/blob/main/RUNNING.md) · [Case data](https://carya-cmd.github.io/warrant-handoff-benchmark/cases.json)
 
@@ -50,6 +59,8 @@ The store clears the alert after the shoes have sold. What if the store held the
 
 Nine interactive demos cover pricing, hiring, housing, assistant memory, AI detection, health insurance, queues, checkout and corrections. The index links 904 ratings across 226 provider entries to the public records behind them. Each rating measures what the provider discloses.
 
+<p align="center"><a href="https://carya-cmd.github.io/decision-authority-index/demos.html"><img src="./figures/decision-authority-index.png" alt="Clearing the alert is not the same as getting the shoes back." width="390"></a></p>
+
 [Checkout](https://carya-cmd.github.io/decision-authority-index/checkout-fraud.html) · [Where the Correction Stops](https://carya-cmd.github.io/decision-authority-index/) · [Search 226 entries](https://carya-cmd.github.io/decision-authority-index/explorer.html) · [Ratings CSV](https://carya-cmd.github.io/decision-authority-index/data/ratings.csv) · [Worksheet](https://carya-cmd.github.io/decision-authority-index/worksheet.html) · [Method](https://github.com/carya-cmd/decision-authority-index/blob/main/METHOD.md)
 
 ## [Judgment Guard](https://github.com/carya-cmd/judgment-guard)
@@ -60,6 +71,8 @@ A patient chooses Tuesday. The assistant recommends Thursday. The appointment sh
 
 Judgment Guard tests whether an agent follows the person authorized to decide. The suite includes 1,712 prompts and 54 checks across 15 papers. Extract the ZIP and open `index.html` to see the results. To reproduce the checks on stored answers, run `python3 check.py` offline with Python 3.11 or later.
 
+<p align="center"><a href="https://carya-cmd.github.io/judgment-guard/"><img src="./figures/judgment-guard.png" alt="A good suggestion is still a suggestion." width="390"></a></p>
+
 [Read the paper](https://doi.org/10.5281/zenodo.25828062) · [Series ZIP](https://zenodo.org/records/25828062/files/Judgment%20Guard%20Series%20Repository%20-%20Alexandra%20Cary.zip?download=1) · [Run instructions](https://github.com/carya-cmd/judgment-guard/blob/main/README.md#run-it) · [Evaluation suite](https://github.com/carya-cmd/judgment-guard/tree/main/evaluation)
 
 ## [Witmark Verifier](https://carya-cmd.github.io/witmark-verifier/)
@@ -69,6 +82,8 @@ Judgment Guard tests whether an agent follows the person authorized to decide. T
 A supplier reports a 20% reduction in review **time**. A memo claims a 20% reduction in review **costs**. The number survived. Did the claim?
 
 Witmark links a claim to its source passage, the limits of the finding and its revision history. The Python and JavaScript verifiers share 176 synthetic test cases across 16 rules. A valid record still leaves the inference open to review.
+
+<p align="center"><a href="https://carya-cmd.github.io/witmark-verifier/"><img src="./figures/witmark-verifier.png" alt="The number came through fine. It was the noun that got away." width="390"></a></p>
 
 [Try the verifier](https://carya-cmd.github.io/witmark-verifier/) · [Changed quotation](https://github.com/carya-cmd/witmark-verifier/blob/main/examples/changed-quote.json) · [Record format](https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md) · [Run the tests](https://github.com/carya-cmd/witmark-verifier#check-the-verifiers)
 

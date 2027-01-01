@@ -1,4 +1,4 @@
-# Papers and interactive demonstrations
+<a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html"><img src="Papers-and-Demonstrations.png" width="100%" alt="Papers and interactive demonstrations · On Human Modeling by Alexandra Cary"></a>
 
 **Alexandra Cary** · [On Human Modeling](https://www.alexandracary.com/) · [GitHub](https://github.com/carya-cmd) · [Daily Zenodo index](https://github.com/carya-cmd/carya-cmd/tree/main/zenodo)
 

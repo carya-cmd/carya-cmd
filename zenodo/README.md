@@ -5,7 +5,8 @@
   <a href="https://orcid.org/0009-0008-2399-5510">ORCID</a> &nbsp; · &nbsp;
   <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22&sort=mostrecent">All publications on Zenodo</a> &nbsp; · &nbsp;
   <strong><a href="https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md">Papers and demonstrations</a></strong> &nbsp; · &nbsp;
-  <a href="https://carya-cmd.github.io/on-human-modeling/explore.html">Interactive research</a>
+  <a href="https://carya-cmd.github.io/on-human-modeling/explore.html">Interactive research</a> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Research profile</a>
 </p>
 
 New public deposits by Alexandra Cary, checked daily at **9 AM and 9 PM New York time**. Each title opens the Zenodo record. Use the DOI beneath it to cite that version.
