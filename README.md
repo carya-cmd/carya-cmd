@@ -1,7 +1,7 @@
-<a href="https://github.com/carya-cmd/carya-cmd/raw/refs/heads/main/Alexandra_Cary_GitHub_Research_Profile.pdf"><img src="./On-Human-Modeling.png" width="100%" alt="Alexandra Cary · On Human Modeling. AI evaluation, human judgment and decision authority. Download the research profile (PDF)."></a>
+<a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf"><img src="./Alexandra-Cary.png" width="100%" alt="Alexandra Cary · On Human Modeling. AI evaluation, human judgment and decision authority. Download the research profile (PDF)."></a>
 
 <p align="center">
-  <strong><a href="https://github.com/carya-cmd/carya-cmd/raw/refs/heads/main/Alexandra_Cary_GitHub_Research_Profile.pdf">↓ Download Alexandra Cary’s research profile (PDF)</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">↓ Download Alexandra Cary’s research profile (PDF)</a></strong> &nbsp; · &nbsp;
   <a href="https://github.com/carya-cmd/carya-cmd/blob/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Preview online</a> &nbsp; · &nbsp;
   <a href="#releases-and-citations">Releases and citations</a>
 </p>
